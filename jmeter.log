@@ -1,0 +1,999 @@
+2026-04-13 11:22:46,422 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2026-04-13 11:22:46,456 INFO o.a.j.JMeter: Loading user properties from: C:\apache-jmeter-5.6.3\bin\user.properties
+2026-04-13 11:22:46,456 INFO o.a.j.JMeter: Loading system properties from: C:\apache-jmeter-5.6.3\bin\system.properties
+2026-04-13 11:22:46,469 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2026-04-13 11:22:46,470 INFO o.a.j.JMeter: Version 5.6.3
+2026-04-13 11:22:46,470 INFO o.a.j.JMeter: java.version=17.0.12
+2026-04-13 11:22:46,470 INFO o.a.j.JMeter: java.vm.name=Java HotSpot(TM) 64-Bit Server VM
+2026-04-13 11:22:46,470 INFO o.a.j.JMeter: os.name=Windows 11
+2026-04-13 11:22:46,470 INFO o.a.j.JMeter: os.arch=amd64
+2026-04-13 11:22:46,470 INFO o.a.j.JMeter: os.version=10.0
+2026-04-13 11:22:46,470 INFO o.a.j.JMeter: file.encoding=Cp1252
+2026-04-13 11:22:46,470 INFO o.a.j.JMeter: java.awt.headless=true
+2026-04-13 11:22:46,470 INFO o.a.j.JMeter: Max memory     =1073741824
+2026-04-13 11:22:46,470 INFO o.a.j.JMeter: Available Processors =12
+2026-04-13 11:22:46,489 INFO o.a.j.JMeter: Default Locale=English (EN)
+2026-04-13 11:22:46,489 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2026-04-13 11:22:46,489 INFO o.a.j.JMeter: JMeterHome=C:\apache-jmeter-5.6.3
+2026-04-13 11:22:46,489 INFO o.a.j.JMeter: user.dir  =C:\performance
+2026-04-13 11:22:46,489 INFO o.a.j.JMeter: PWD       =C:\performance
+2026-04-13 11:22:46,498 INFO o.a.j.JMeter: IP: 192.168.1.66 Name: MAXPRODUCAOES FullName: MAXPRODUCAOES
+2026-04-13 11:22:46,520 INFO o.a.j.JMeter: Setting property 'jmeter.reportgenerator.outputdir' to:'C:\performance\reports\relatorio-pico'
+2026-04-13 11:22:46,525 INFO o.a.j.s.FileServer: Default base='C:\performance'
+2026-04-13 11:22:46,533 INFO o.a.j.s.FileServer: Set new base='C:\performance\jmeter'
+2026-04-13 11:22:46,886 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-04-13 11:22:46,946 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-04-13 11:22:46,952 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-04-13 11:22:46,955 INFO o.a.j.s.SaveService: Loading file: jmeter\blazedemo-pico.jmx
+2026-04-13 11:22:47,006 INFO o.a.j.p.h.c.CookieManager: Settings: Delete null: true Check: true Allow variable: true Save: false Prefix: COOKIE_
+2026-04-13 11:22:47,065 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-04-13 11:22:47,065 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-04-13 11:22:47,065 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-04-13 11:22:47,065 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-04-13 11:22:47,065 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-04-13 11:22:47,065 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-04-13 11:22:47,093 INFO o.a.j.JMeter: Creating summariser <summary>
+2026-04-13 11:22:47,099 INFO o.a.j.r.d.ReportGenerator: ReportGenerator will use for Parsing the separator: ','
+2026-04-13 11:22:47,099 INFO o.a.j.r.d.ReportGenerator: Will generate report at end of test from  results file: results/resultado-pico.jtl
+2026-04-13 11:22:47,099 INFO o.a.j.r.d.ReportGenerator: Reading report generator properties from: C:\apache-jmeter-5.6.3\bin\reportgenerator.properties
+2026-04-13 11:22:47,100 INFO o.a.j.r.d.ReportGenerator: Merging with JMeter properties
+2026-04-13 11:22:47,104 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.temp_dir' not found, using default value 'temp' instead.
+2026-04-13 11:22:47,109 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.apdex_per_transaction' not found, using default value 'null' instead.
+2026-04-13 11:22:47,109 INFO o.a.j.r.c.ReportGeneratorConfiguration: apdex_per_transaction is empty, not APDEX per transaction customization
+2026-04-13 11:22:47,110 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.sample_filter' not found, using default value 'null' instead.
+2026-04-13 11:22:47,110 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.report_title' not found, using default value 'null' instead.
+2026-04-13 11:22:47,110 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.start_date' not found, using default value 'null' instead.
+2026-04-13 11:22:47,110 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.end_date' not found, using default value 'null' instead.
+2026-04-13 11:22:47,110 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.date_format' not found, using default value 'null' instead.
+2026-04-13 11:22:47,110 INFO o.a.j.r.c.ReportGeneratorConfiguration: Will use date range start date: null, end date: null
+2026-04-13 11:22:47,113 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.totalTPS.exclude_controllers' not found, using default value 'false' instead.
+2026-04-13 11:22:47,113 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.activeThreadsOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-04-13 11:22:47,114 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.timeVsThreads.exclude_controllers' not found, using default value 'false' instead.
+2026-04-13 11:22:47,114 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimeDistribution.exclude_controllers' not found, using default value 'false' instead.
+2026-04-13 11:22:47,114 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.transactionsPerSecond.exclude_controllers' not found, using default value 'false' instead.
+2026-04-13 11:22:47,114 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentiles.exclude_controllers' not found, using default value 'false' instead.
+2026-04-13 11:22:47,114 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentilesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-04-13 11:22:47,114 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-04-13 11:22:47,114 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.connectTimeOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-04-13 11:22:47,114 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.latenciesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-04-13 11:22:47,116 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.filters_only_sample_series' not found, using default value 'true' instead.
+2026-04-13 11:22:47,117 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.series_filter' not found, using default value '' instead.
+2026-04-13 11:22:47,117 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.show_controllers_only' not found, using default value 'false' instead.
+2026-04-13 11:22:47,117 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.filters_only_sample_series' not found, using default value 'true' instead.
+2026-04-13 11:22:47,117 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.series_filter' not found, using default value '' instead.
+2026-04-13 11:22:47,118 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.show_controllers_only' not found, using default value 'false' instead.
+2026-04-13 11:22:47,138 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-04-13 11:22:47,139 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-04-13 11:22:47,139 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-04-13 11:22:47,153 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2026-04-13 11:22:47,153 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2026-04-13 11:22:47,351 INFO o.a.j.JMeter: Running test (1776090167351)
+2026-04-13 11:22:47,376 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : Pico - Compra de passagem
+2026-04-13 11:22:47,376 INFO o.a.j.e.StandardJMeterEngine: Starting 320 threads for group Pico - Compra de passagem.
+2026-04-13 11:22:47,376 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-04-13 11:22:47,376 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=320 ramp-up=10 delayedStart=false
+2026-04-13 11:22:47,392 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2026-04-13 11:22:47,392 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2026-04-13 11:22:47,392 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2026-04-13 11:22:47,392 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2026-04-13 11:22:47,612 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-1
+2026-04-13 11:22:47,617 INFO o.a.j.s.FileServer: Stored: c:/performance/jmeter/data/passageiros.csv
+2026-04-13 11:22:47,629 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-04-13 11:22:47,629 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-04-13 11:22:47,638 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-2
+2026-04-13 11:22:47,657 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-3
+2026-04-13 11:22:47,673 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = MAXPRODUCAOES
+2026-04-13 11:22:47,680 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2026-04-13 11:22:47,700 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-4
+2026-04-13 11:22:47,727 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-5
+2026-04-13 11:22:47,759 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-6
+2026-04-13 11:22:47,787 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-7
+2026-04-13 11:22:47,801 INFO o.a.j.p.h.s.h.LazyLayeredConnectionSocketFactory: Setting up HTTPS TrustAll Socket Factory
+2026-04-13 11:22:47,815 INFO o.a.j.u.JsseSSLManager: Using default SSL protocol: TLS
+2026-04-13 11:22:47,815 INFO o.a.j.u.JsseSSLManager: SSL session context: per-thread
+2026-04-13 11:22:47,815 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-8
+2026-04-13 11:22:47,837 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-9
+2026-04-13 11:22:47,879 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-10
+2026-04-13 11:22:47,907 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-11
+2026-04-13 11:22:47,937 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-12
+2026-04-13 11:22:47,967 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-13
+2026-04-13 11:22:47,996 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-14
+2026-04-13 11:22:48,003 INFO o.a.j.u.SSLManager: JmeterKeyStore Location:  type JKS
+2026-04-13 11:22:48,008 INFO o.a.j.u.SSLManager: KeyStore created OK
+2026-04-13 11:22:48,008 WARN o.a.j.u.SSLManager: Keystore file not found, loading empty keystore
+2026-04-13 11:22:48,022 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-15
+2026-04-13 11:22:48,051 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-16
+2026-04-13 11:22:48,068 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-17
+2026-04-13 11:22:48,113 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-18
+2026-04-13 11:22:48,129 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-19
+2026-04-13 11:22:48,162 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-20
+2026-04-13 11:22:48,202 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-21
+2026-04-13 11:22:48,223 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-22
+2026-04-13 11:22:48,262 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-23
+2026-04-13 11:22:48,293 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-24
+2026-04-13 11:22:48,322 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-25
+2026-04-13 11:22:48,354 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-26
+2026-04-13 11:22:48,379 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-27
+2026-04-13 11:22:48,421 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-28
+2026-04-13 11:22:48,435 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-29
+2026-04-13 11:22:48,474 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-30
+2026-04-13 11:22:48,504 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-31
+2026-04-13 11:22:48,535 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-32
+2026-04-13 11:22:48,551 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-33
+2026-04-13 11:22:48,593 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-34
+2026-04-13 11:22:48,623 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-35
+2026-04-13 11:22:48,650 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-36
+2026-04-13 11:22:48,680 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-37
+2026-04-13 11:22:48,718 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-38
+2026-04-13 11:22:48,787 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-39
+2026-04-13 11:22:48,789 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-40
+2026-04-13 11:22:48,805 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-41
+2026-04-13 11:22:48,832 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-42
+2026-04-13 11:22:48,861 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-43
+2026-04-13 11:22:48,890 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-44
+2026-04-13 11:22:48,909 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-45
+2026-04-13 11:22:48,952 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-46
+2026-04-13 11:22:48,970 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-47
+2026-04-13 11:22:49,011 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-48
+2026-04-13 11:22:49,041 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-49
+2026-04-13 11:22:49,072 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-50
+2026-04-13 11:22:49,092 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-51
+2026-04-13 11:22:49,122 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-52
+2026-04-13 11:22:49,162 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-53
+2026-04-13 11:22:49,190 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-54
+2026-04-13 11:22:49,222 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-55
+2026-04-13 11:22:49,251 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-56
+2026-04-13 11:22:49,280 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-57
+2026-04-13 11:22:49,306 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-58
+2026-04-13 11:22:49,341 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-59
+2026-04-13 11:22:49,372 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-60
+2026-04-13 11:22:49,401 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-61
+2026-04-13 11:22:49,434 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-62
+2026-04-13 11:22:49,463 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-63
+2026-04-13 11:22:49,483 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-64
+2026-04-13 11:22:49,522 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-65
+2026-04-13 11:22:49,553 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-66
+2026-04-13 11:22:49,581 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-67
+2026-04-13 11:22:49,605 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-68
+2026-04-13 11:22:49,645 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-69
+2026-04-13 11:22:49,664 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-70
+2026-04-13 11:22:49,696 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-71
+2026-04-13 11:22:49,726 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-72
+2026-04-13 11:22:49,757 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-73
+2026-04-13 11:22:49,787 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-74
+2026-04-13 11:22:49,815 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-75
+2026-04-13 11:22:49,856 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-76
+2026-04-13 11:22:49,878 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-77
+2026-04-13 11:22:49,909 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-78
+2026-04-13 11:22:49,946 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-79
+2026-04-13 11:22:49,978 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-80
+2026-04-13 11:22:50,000 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-81
+2026-04-13 11:22:50,037 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-82
+2026-04-13 11:22:50,068 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-83
+2026-04-13 11:22:50,101 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-84
+2026-04-13 11:22:50,128 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-85
+2026-04-13 11:22:50,160 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-86
+2026-04-13 11:22:50,188 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-87
+2026-04-13 11:22:50,221 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-88
+2026-04-13 11:22:50,249 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-89
+2026-04-13 11:22:50,279 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-90
+2026-04-13 11:22:50,314 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-91
+2026-04-13 11:22:50,342 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-92
+2026-04-13 11:22:50,364 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-93
+2026-04-13 11:22:50,401 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-94
+2026-04-13 11:22:50,434 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-95
+2026-04-13 11:22:50,465 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-96
+2026-04-13 11:22:50,482 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-97
+2026-04-13 11:22:50,525 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-98
+2026-04-13 11:22:50,556 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-99
+2026-04-13 11:22:50,584 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-100
+2026-04-13 11:22:50,618 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-101
+2026-04-13 11:22:50,626 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-102
+2026-04-13 11:22:50,660 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-103
+2026-04-13 11:22:50,690 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-104
+2026-04-13 11:22:50,732 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-105
+2026-04-13 11:22:50,751 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-106
+2026-04-13 11:22:50,782 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-107
+2026-04-13 11:22:50,823 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-108
+2026-04-13 11:22:50,843 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-109
+2026-04-13 11:22:50,883 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-110
+2026-04-13 11:22:50,915 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-111
+2026-04-13 11:22:50,940 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-112
+2026-04-13 11:22:50,973 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-113
+2026-04-13 11:22:51,006 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-114
+2026-04-13 11:22:51,034 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-115
+2026-04-13 11:22:51,055 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-116
+2026-04-13 11:22:51,084 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-117
+2026-04-13 11:22:51,116 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-118
+2026-04-13 11:22:51,146 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-119
+2026-04-13 11:22:51,186 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-120
+2026-04-13 11:22:51,204 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-121
+2026-04-13 11:22:51,245 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-122
+2026-04-13 11:22:51,266 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-123
+2026-04-13 11:22:51,306 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-124
+2026-04-13 11:22:51,336 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-125
+2026-04-13 11:22:51,367 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-126
+2026-04-13 11:22:51,395 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-127
+2026-04-13 11:22:51,427 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-128
+2026-04-13 11:22:51,458 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-129
+2026-04-13 11:22:51,482 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-130
+2026-04-13 11:22:51,509 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-131
+2026-04-13 11:22:51,540 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-132
+2026-04-13 11:22:51,571 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-133
+2026-04-13 11:22:51,602 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-134
+2026-04-13 11:22:51,621 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-135
+2026-04-13 11:22:51,651 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-136
+2026-04-13 11:22:51,690 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-137
+2026-04-13 11:22:51,719 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-138
+2026-04-13 11:22:51,742 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-139
+2026-04-13 11:22:51,782 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-140
+2026-04-13 11:22:51,810 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-141
+2026-04-13 11:22:51,842 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-142
+2026-04-13 11:22:51,875 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-143
+2026-04-13 11:22:51,904 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-144
+2026-04-13 11:22:51,931 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-145
+2026-04-13 11:22:51,963 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-146
+2026-04-13 11:22:51,993 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-147
+2026-04-13 11:22:52,013 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-148
+2026-04-13 11:22:52,046 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-149
+2026-04-13 11:22:52,085 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-150
+2026-04-13 11:22:52,115 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-151
+2026-04-13 11:22:52,142 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-152
+2026-04-13 11:22:52,174 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-153
+2026-04-13 11:22:52,204 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-154
+2026-04-13 11:22:52,234 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-155
+2026-04-13 11:22:52,266 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-156
+2026-04-13 11:22:52,297 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-157
+2026-04-13 11:22:52,318 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-158
+2026-04-13 11:22:52,357 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-159
+2026-04-13 11:22:52,385 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-160
+2026-04-13 11:22:52,414 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-161
+2026-04-13 11:22:52,445 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-162
+2026-04-13 11:22:52,475 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-163
+2026-04-13 11:22:52,508 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-164
+2026-04-13 11:22:52,537 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-165
+2026-04-13 11:22:52,559 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-166
+2026-04-13 11:22:52,590 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-167
+2026-04-13 11:22:52,628 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-168
+2026-04-13 11:22:52,658 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-169
+2026-04-13 11:22:52,680 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-170
+2026-04-13 11:22:52,718 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-171
+2026-04-13 11:22:52,748 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-172
+2026-04-13 11:22:52,781 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-173
+2026-04-13 11:22:52,812 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-174
+2026-04-13 11:22:52,829 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-175
+2026-04-13 11:22:52,872 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-176
+2026-04-13 11:22:52,901 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-177
+2026-04-13 11:22:52,924 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-178
+2026-04-13 11:22:52,962 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-179
+2026-04-13 11:22:52,992 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-180
+2026-04-13 11:22:53,022 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-181
+2026-04-13 11:22:53,055 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-182
+2026-04-13 11:22:53,073 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-183
+2026-04-13 11:22:53,115 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-184
+2026-04-13 11:22:53,149 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-185
+2026-04-13 11:22:53,177 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-186
+2026-04-13 11:22:53,194 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-187
+2026-04-13 11:22:53,236 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-188
+2026-04-13 11:22:53,255 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-189
+2026-04-13 11:22:53,298 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-190
+2026-04-13 11:22:53,328 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-191
+2026-04-13 11:22:53,355 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-192
+2026-04-13 11:22:53,387 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-193
+2026-04-13 11:22:53,418 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-194
+2026-04-13 11:22:53,446 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-195
+2026-04-13 11:22:53,477 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-196
+2026-04-13 11:22:53,506 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-197
+2026-04-13 11:22:53,538 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-198
+2026-04-13 11:22:53,568 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-199
+2026-04-13 11:22:53,599 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-200
+2026-04-13 11:22:53,628 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-201
+2026-04-13 11:22:53,652 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-202
+2026-04-13 11:22:53,689 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-203
+2026-04-13 11:22:53,720 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-204
+2026-04-13 11:22:53,750 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-205
+2026-04-13 11:22:53,780 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-206
+2026-04-13 11:22:53,810 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-207
+2026-04-13 11:22:53,841 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-208
+2026-04-13 11:22:53,872 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-209
+2026-04-13 11:22:53,903 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-210
+2026-04-13 11:22:53,933 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-211
+2026-04-13 11:22:53,964 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-212
+2026-04-13 11:22:53,993 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-213
+2026-04-13 11:22:54,030 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-214
+2026-04-13 11:22:54,056 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-215
+2026-04-13 11:22:54,084 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-216
+2026-04-13 11:22:54,116 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-217
+2026-04-13 11:22:54,145 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-218
+2026-04-13 11:22:54,175 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-219
+2026-04-13 11:22:54,199 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-220
+2026-04-13 11:22:54,229 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-221
+2026-04-13 11:22:54,267 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-222
+2026-04-13 11:22:54,290 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-223
+2026-04-13 11:22:54,320 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-224
+2026-04-13 11:22:54,351 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-225
+2026-04-13 11:22:54,380 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-226
+2026-04-13 11:22:54,411 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-227
+2026-04-13 11:22:54,442 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-228
+2026-04-13 11:22:54,472 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-229
+2026-04-13 11:22:54,502 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-230
+2026-04-13 11:22:54,533 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-231
+2026-04-13 11:22:54,563 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-232
+2026-04-13 11:22:54,594 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-233
+2026-04-13 11:22:54,624 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-234
+2026-04-13 11:22:54,654 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-235
+2026-04-13 11:22:54,684 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-236
+2026-04-13 11:22:54,713 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-237
+2026-04-13 11:22:54,755 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-238
+2026-04-13 11:22:54,784 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-239
+2026-04-13 11:22:54,805 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-240
+2026-04-13 11:22:54,844 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-241
+2026-04-13 11:22:54,875 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-242
+2026-04-13 11:22:54,898 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-243
+2026-04-13 11:22:54,936 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-244
+2026-04-13 11:22:54,968 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-245
+2026-04-13 11:22:54,989 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-246
+2026-04-13 11:22:55,017 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-247
+2026-04-13 11:22:55,061 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-248
+2026-04-13 11:22:55,081 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-249
+2026-04-13 11:22:55,119 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-250
+2026-04-13 11:22:55,148 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-251
+2026-04-13 11:22:55,182 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-252
+2026-04-13 11:22:55,211 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-253
+2026-04-13 11:22:55,244 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-254
+2026-04-13 11:22:55,273 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-255
+2026-04-13 11:22:55,300 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-256
+2026-04-13 11:22:55,324 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-257
+2026-04-13 11:22:55,351 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-258
+2026-04-13 11:22:55,382 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-259
+2026-04-13 11:22:55,412 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-260
+2026-04-13 11:22:55,442 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-261
+2026-04-13 11:22:55,475 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-262
+2026-04-13 11:22:55,513 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-263
+2026-04-13 11:22:55,544 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-264
+2026-04-13 11:22:55,567 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-265
+2026-04-13 11:22:55,598 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-266
+2026-04-13 11:22:55,639 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-267
+2026-04-13 11:22:55,669 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-268
+2026-04-13 11:22:55,701 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-269
+2026-04-13 11:22:55,732 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-270
+2026-04-13 11:22:55,763 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-271
+2026-04-13 11:22:55,795 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-272
+2026-04-13 11:22:55,834 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-273
+2026-04-13 11:22:55,858 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-274
+2026-04-13 11:22:55,873 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-275
+2026-04-13 11:22:55,907 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-276
+2026-04-13 11:22:55,937 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-277
+2026-04-13 11:22:55,968 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-278
+2026-04-13 11:22:55,998 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-279
+2026-04-13 11:22:56,030 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-280
+2026-04-13 11:22:56,062 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-281
+2026-04-13 11:22:56,095 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-282
+2026-04-13 11:22:56,126 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-283
+2026-04-13 11:22:56,159 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-284
+2026-04-13 11:22:56,190 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-285
+2026-04-13 11:22:56,221 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-286
+2026-04-13 11:22:56,252 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-287
+2026-04-13 11:22:56,283 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-288
+2026-04-13 11:22:56,313 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-289
+2026-04-13 11:22:56,344 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-290
+2026-04-13 11:22:56,376 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-291
+2026-04-13 11:22:56,407 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-292
+2026-04-13 11:22:56,441 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-293
+2026-04-13 11:22:56,469 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-294
+2026-04-13 11:22:56,501 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-295
+2026-04-13 11:22:56,531 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-296
+2026-04-13 11:22:56,563 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-297
+2026-04-13 11:22:56,595 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-298
+2026-04-13 11:22:56,626 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-299
+2026-04-13 11:22:56,660 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-300
+2026-04-13 11:22:56,690 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-301
+2026-04-13 11:22:56,720 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-302
+2026-04-13 11:22:56,751 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-303
+2026-04-13 11:22:56,781 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-304
+2026-04-13 11:22:56,813 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-305
+2026-04-13 11:22:56,845 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-306
+2026-04-13 11:22:56,877 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-307
+2026-04-13 11:22:56,908 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-308
+2026-04-13 11:22:56,939 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-309
+2026-04-13 11:22:56,970 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-310
+2026-04-13 11:22:57,002 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-311
+2026-04-13 11:22:57,033 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-312
+2026-04-13 11:22:57,064 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-313
+2026-04-13 11:22:57,094 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-314
+2026-04-13 11:22:57,124 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-315
+2026-04-13 11:22:57,156 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-316
+2026-04-13 11:22:57,189 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-317
+2026-04-13 11:22:57,219 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-318
+2026-04-13 11:22:57,251 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-319
+2026-04-13 11:22:57,265 INFO o.a.j.t.JMeterThread: Thread started: Pico - Compra de passagem 1-320
+2026-04-13 11:23:46,429 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-21
+2026-04-13 11:23:46,637 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-114
+2026-04-13 11:23:46,650 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-65
+2026-04-13 11:23:46,665 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-23
+2026-04-13 11:23:46,688 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-152
+2026-04-13 11:23:46,688 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-35
+2026-04-13 11:23:46,725 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-58
+2026-04-13 11:23:46,733 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-74
+2026-04-13 11:23:46,736 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-260
+2026-04-13 11:23:46,750 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-44
+2026-04-13 11:23:46,753 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-38
+2026-04-13 11:23:46,802 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-174
+2026-04-13 11:23:46,810 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-27
+2026-04-13 11:23:46,814 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-153
+2026-04-13 11:23:46,837 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-200
+2026-04-13 11:23:46,878 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-202
+2026-04-13 11:23:46,886 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-100
+2026-04-13 11:23:46,894 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-262
+2026-04-13 11:23:46,911 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-175
+2026-04-13 11:23:46,945 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-5
+2026-04-13 11:23:46,966 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-296
+2026-04-13 11:23:46,978 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-117
+2026-04-13 11:23:46,981 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-102
+2026-04-13 11:23:46,987 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-178
+2026-04-13 11:23:46,991 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-228
+2026-04-13 11:23:47,001 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-298
+2026-04-13 11:23:47,022 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-266
+2026-04-13 11:23:47,030 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-265
+2026-04-13 11:23:47,033 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-15
+2026-04-13 11:23:47,039 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-50
+2026-04-13 11:23:47,041 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-51
+2026-04-13 11:23:47,050 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-87
+2026-04-13 11:23:47,054 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-201
+2026-04-13 11:23:47,068 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-14
+2026-04-13 11:23:47,068 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-230
+2026-04-13 11:23:47,085 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-75
+2026-04-13 11:23:47,086 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-300
+2026-04-13 11:23:47,105 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-170
+2026-04-13 11:23:47,109 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-106
+2026-04-13 11:23:47,111 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-177
+2026-04-13 11:23:47,112 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-108
+2026-04-13 11:23:47,118 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-61
+2026-04-13 11:23:47,121 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-36
+2026-04-13 11:23:47,123 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-155
+2026-04-13 11:23:47,128 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-232
+2026-04-13 11:23:47,141 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-40
+2026-04-13 11:23:47,144 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-206
+2026-04-13 11:23:47,146 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-233
+2026-04-13 11:23:47,146 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-62
+2026-04-13 11:23:47,149 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-6
+2026-04-13 11:23:47,153 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-235
+2026-04-13 11:23:47,171 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-180
+2026-04-13 11:23:47,214 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-137
+2026-04-13 11:23:47,220 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-49
+2026-04-13 11:23:47,224 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-203
+2026-04-13 11:23:47,226 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-84
+2026-04-13 11:23:47,229 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-267
+2026-04-13 11:23:47,250 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-208
+2026-04-13 11:23:47,251 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-120
+2026-04-13 11:23:47,263 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-118
+2026-04-13 11:23:47,269 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-1
+2026-04-13 11:23:47,289 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-119
+2026-04-13 11:23:47,299 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-207
+2026-04-13 11:23:47,319 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-116
+2026-04-13 11:23:47,320 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-303
+2026-04-13 11:23:47,332 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-304
+2026-04-13 11:23:47,336 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-89
+2026-04-13 11:23:47,338 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-274
+2026-04-13 11:23:47,340 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-103
+2026-04-13 11:23:47,340 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-33
+2026-04-13 11:23:47,342 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-66
+2026-04-13 11:23:47,350 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-2
+2026-04-13 11:23:47,351 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-179
+2026-04-13 11:23:47,364 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-205
+2026-04-13 11:23:47,366 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-236
+2026-04-13 11:23:47,391 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-204
+2026-04-13 11:23:47,391 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-136
+2026-04-13 11:23:47,395 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-268
+2026-04-13 11:23:47,401 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-135
+2026-04-13 11:23:47,407 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-12
+2026-04-13 11:23:47,407 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-12
+2026-04-13 11:23:47,414 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-32
+2026-04-13 11:23:47,419 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-48
+2026-04-13 11:23:47,420 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-307
+2026-04-13 11:23:47,422 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-86
+2026-04-13 11:23:47,422 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-186
+2026-04-13 11:23:47,422 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-90
+2026-04-13 11:23:47,422 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-157
+2026-04-13 11:23:47,442 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-158
+2026-04-13 11:23:47,481 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-209
+2026-04-13 11:23:47,483 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-45
+2026-04-13 11:23:47,483 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-107
+2026-04-13 11:23:47,483 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-45
+2026-04-13 11:23:47,483 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-107
+2026-04-13 11:23:47,484 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-181
+2026-04-13 11:23:47,485 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-22
+2026-04-13 11:23:47,485 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-22
+2026-04-13 11:23:47,497 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-64
+2026-04-13 11:23:47,497 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-64
+2026-04-13 11:23:47,507 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-11
+2026-04-13 11:23:47,508 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-11
+2026-04-13 11:23:47,508 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-34
+2026-04-13 11:23:47,508 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-34
+2026-04-13 11:23:47,511 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-122
+2026-04-13 11:23:47,511 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-122
+2026-04-13 11:23:47,511 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-269
+2026-04-13 11:23:47,514 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-210
+2026-04-13 11:23:47,515 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-184
+2026-04-13 11:23:47,518 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-183
+2026-04-13 11:23:47,525 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-238
+2026-04-13 11:23:47,533 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-18
+2026-04-13 11:23:47,533 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-18
+2026-04-13 11:23:47,537 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-54
+2026-04-13 11:23:47,537 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-54
+2026-04-13 11:23:47,549 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-185
+2026-04-13 11:23:47,549 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-101
+2026-04-13 11:23:47,550 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-185
+2026-04-13 11:23:47,550 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-101
+2026-04-13 11:23:47,552 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-42
+2026-04-13 11:23:47,552 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-42
+2026-04-13 11:23:47,556 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-237
+2026-04-13 11:23:47,584 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-125
+2026-04-13 11:23:47,584 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-140
+2026-04-13 11:23:47,584 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-125
+2026-04-13 11:23:47,585 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-140
+2026-04-13 11:23:47,593 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-91
+2026-04-13 11:23:47,593 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-91
+2026-04-13 11:23:47,597 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-104
+2026-04-13 11:23:47,597 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-104
+2026-04-13 11:23:47,600 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-143
+2026-04-13 11:23:47,600 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-143
+2026-04-13 11:23:47,612 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-163
+2026-04-13 11:23:47,612 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-163
+2026-04-13 11:23:47,624 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-308
+2026-04-13 11:23:47,625 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-308
+2026-04-13 11:23:47,625 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-278
+2026-04-13 11:23:47,625 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-9
+2026-04-13 11:23:47,626 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-278
+2026-04-13 11:23:47,626 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-9
+2026-04-13 11:23:47,629 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-55
+2026-04-13 11:23:47,629 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-55
+2026-04-13 11:23:47,631 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-77
+2026-04-13 11:23:47,631 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-77
+2026-04-13 11:23:47,635 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-110
+2026-04-13 11:23:47,635 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-110
+2026-04-13 11:23:47,639 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-99
+2026-04-13 11:23:47,639 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-99
+2026-04-13 11:23:47,641 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-31
+2026-04-13 11:23:47,642 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-31
+2026-04-13 11:23:47,643 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-52
+2026-04-13 11:23:47,643 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-52
+2026-04-13 11:23:47,645 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-273
+2026-04-13 11:23:47,645 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-273
+2026-04-13 11:23:47,651 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-47
+2026-04-13 11:23:47,651 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-47
+2026-04-13 11:23:47,658 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-39
+2026-04-13 11:23:47,659 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-39
+2026-04-13 11:23:47,662 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-211
+2026-04-13 11:23:47,663 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-211
+2026-04-13 11:23:47,676 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-17
+2026-04-13 11:23:47,676 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-17
+2026-04-13 11:23:47,698 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-93
+2026-04-13 11:23:47,698 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-276
+2026-04-13 11:23:47,698 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-276
+2026-04-13 11:23:47,698 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-93
+2026-04-13 11:23:47,701 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-26
+2026-04-13 11:23:47,701 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-26
+2026-04-13 11:23:47,701 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-243
+2026-04-13 11:23:47,702 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-243
+2026-04-13 11:23:47,703 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-275
+2026-04-13 11:23:47,704 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-275
+2026-04-13 11:23:47,712 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-270
+2026-04-13 11:23:47,712 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-270
+2026-04-13 11:23:47,718 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-128
+2026-04-13 11:23:47,718 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-128
+2026-04-13 11:23:47,722 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-141
+2026-04-13 11:23:47,723 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-141
+2026-04-13 11:23:47,726 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-41
+2026-04-13 11:23:47,726 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-41
+2026-04-13 11:23:47,728 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-316
+2026-04-13 11:23:47,728 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-316
+2026-04-13 11:23:47,732 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-182
+2026-04-13 11:23:47,732 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-79
+2026-04-13 11:23:47,733 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-146
+2026-04-13 11:23:47,733 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-79
+2026-04-13 11:23:47,733 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-182
+2026-04-13 11:23:47,733 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-146
+2026-04-13 11:23:47,740 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-313
+2026-04-13 11:23:47,741 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-313
+2026-04-13 11:23:47,762 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-279
+2026-04-13 11:23:47,762 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-279
+2026-04-13 11:23:47,763 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-142
+2026-04-13 11:23:47,763 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-142
+2026-04-13 11:23:47,773 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-160
+2026-04-13 11:23:47,774 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-160
+2026-04-13 11:23:47,790 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-277
+2026-04-13 11:23:47,791 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-277
+2026-04-13 11:23:47,796 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-57
+2026-04-13 11:23:47,796 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-57
+2026-04-13 11:23:47,800 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-234
+2026-04-13 11:23:47,800 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-234
+2026-04-13 11:23:47,804 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-248
+2026-04-13 11:23:47,804 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-248
+2026-04-13 11:23:47,805 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-16
+2026-04-13 11:23:47,805 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-16
+2026-04-13 11:23:47,806 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-138
+2026-04-13 11:23:47,806 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-138
+2026-04-13 11:23:47,807 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-159
+2026-04-13 11:23:47,808 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-159
+2026-04-13 11:23:47,815 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-82
+2026-04-13 11:23:47,816 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-82
+2026-04-13 11:23:47,816 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-139
+2026-04-13 11:23:47,816 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-249
+2026-04-13 11:23:47,817 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-139
+2026-04-13 11:23:47,817 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-249
+2026-04-13 11:23:47,824 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-73
+2026-04-13 11:23:47,824 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-73
+2026-04-13 11:23:47,829 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-219
+2026-04-13 11:23:47,829 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-219
+2026-04-13 11:23:47,830 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-283
+2026-04-13 11:23:47,830 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-283
+2026-04-13 11:23:47,832 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-164
+2026-04-13 11:23:47,832 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-164
+2026-04-13 11:23:47,842 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-319
+2026-04-13 11:23:47,842 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-319
+2026-04-13 11:23:47,845 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-63
+2026-04-13 11:23:47,846 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-63
+2026-04-13 11:23:47,848 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-43
+2026-04-13 11:23:47,848 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-43
+2026-04-13 11:23:47,855 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-302
+2026-04-13 11:23:47,855 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-302
+2026-04-13 11:23:47,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-314
+2026-04-13 11:23:47,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-187
+2026-04-13 11:23:47,856 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-314
+2026-04-13 11:23:47,857 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-187
+2026-04-13 11:23:47,859 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-214
+2026-04-13 11:23:47,859 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-214
+2026-04-13 11:23:47,884 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-317
+2026-04-13 11:23:47,884 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-317
+2026-04-13 11:23:47,897 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-29
+2026-04-13 11:23:47,897 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-29
+2026-04-13 11:23:47,899 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-168
+2026-04-13 11:23:47,899 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-168
+2026-04-13 11:23:47,902 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-166
+2026-04-13 11:23:47,903 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-166
+2026-04-13 11:23:47,913 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-161
+2026-04-13 11:23:47,913 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-161
+2026-04-13 11:23:47,920 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-88
+2026-04-13 11:23:47,920 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-88
+2026-04-13 11:23:47,921 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-246
+2026-04-13 11:23:47,921 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-246
+2026-04-13 11:23:47,924 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-124
+2026-04-13 11:23:47,924 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-124
+2026-04-13 11:23:47,927 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-312
+2026-04-13 11:23:47,927 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-312
+2026-04-13 11:23:47,930 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-190
+2026-04-13 11:23:47,930 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-190
+2026-04-13 11:23:47,936 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-217
+2026-04-13 11:23:47,937 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-217
+2026-04-13 11:23:47,938 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-28
+2026-04-13 11:23:47,938 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-28
+2026-04-13 11:23:47,946 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-19
+2026-04-13 11:23:47,947 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-19
+2026-04-13 11:23:47,947 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-239
+2026-04-13 11:23:47,947 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-239
+2026-04-13 11:23:47,949 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-78
+2026-04-13 11:23:47,949 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-78
+2026-04-13 11:23:47,956 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-68
+2026-04-13 11:23:47,956 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-280
+2026-04-13 11:23:47,957 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-68
+2026-04-13 11:23:47,957 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-280
+2026-04-13 11:23:47,960 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-149
+2026-04-13 11:23:47,960 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-149
+2026-04-13 11:23:47,966 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-60
+2026-04-13 11:23:47,967 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-60
+2026-04-13 11:23:47,971 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-271
+2026-04-13 11:23:47,971 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-271
+2026-04-13 11:23:47,976 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-215
+2026-04-13 11:23:47,976 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-215
+2026-04-13 11:23:47,979 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-294
+2026-04-13 11:23:47,979 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-294
+2026-04-13 11:23:47,981 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-109
+2026-04-13 11:23:47,982 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-109
+2026-04-13 11:23:47,984 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-222
+2026-04-13 11:23:47,985 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-293
+2026-04-13 11:23:47,985 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-222
+2026-04-13 11:23:47,985 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-293
+2026-04-13 11:23:48,001 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-295
+2026-04-13 11:23:48,002 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-295
+2026-04-13 11:23:48,018 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-191
+2026-04-13 11:23:48,019 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-191
+2026-04-13 11:23:48,023 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-56
+2026-04-13 11:23:48,024 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-56
+2026-04-13 11:23:48,027 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-145
+2026-04-13 11:23:48,027 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-145
+2026-04-13 11:23:48,028 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-240
+2026-04-13 11:23:48,028 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-240
+2026-04-13 11:23:48,028 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-250
+2026-04-13 11:23:48,029 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-250
+2026-04-13 11:23:48,033 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-8
+2026-04-13 11:23:48,034 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-8
+2026-04-13 11:23:48,040 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-216
+2026-04-13 11:23:48,040 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-216
+2026-04-13 11:23:48,045 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-176
+2026-04-13 11:23:48,046 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-176
+2026-04-13 11:23:48,048 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-4
+2026-04-13 11:23:48,048 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-4
+2026-04-13 11:23:48,076 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-288
+2026-04-13 11:23:48,076 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-288
+2026-04-13 11:23:48,087 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-272
+2026-04-13 11:23:48,087 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-272
+2026-04-13 11:23:48,087 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-213
+2026-04-13 11:23:48,088 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-213
+2026-04-13 11:23:48,103 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-218
+2026-04-13 11:23:48,103 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-218
+2026-04-13 11:23:48,104 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-310
+2026-04-13 11:23:48,105 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-310
+2026-04-13 11:23:48,106 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-301
+2026-04-13 11:23:48,106 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-301
+2026-04-13 11:23:48,109 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-94
+2026-04-13 11:23:48,109 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-167
+2026-04-13 11:23:48,110 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-94
+2026-04-13 11:23:48,110 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-167
+2026-04-13 11:23:48,113 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-115
+2026-04-13 11:23:48,113 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-115
+2026-04-13 11:23:48,115 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-59
+2026-04-13 11:23:48,116 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-59
+2026-04-13 11:23:48,116 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-70
+2026-04-13 11:23:48,116 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-70
+2026-04-13 11:23:48,119 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-247
+2026-04-13 11:23:48,119 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-247
+2026-04-13 11:23:48,120 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-80
+2026-04-13 11:23:48,120 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-80
+2026-04-13 11:23:48,131 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-3
+2026-04-13 11:23:48,132 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-3
+2026-04-13 11:23:48,132 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-111
+2026-04-13 11:23:48,133 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-111
+2026-04-13 11:23:48,134 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-72
+2026-04-13 11:23:48,135 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-72
+2026-04-13 11:23:48,149 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-151
+2026-04-13 11:23:48,149 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-151
+2026-04-13 11:23:48,152 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-126
+2026-04-13 11:23:48,152 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-126
+2026-04-13 11:23:48,164 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-112
+2026-04-13 11:23:48,164 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-112
+2026-04-13 11:23:48,167 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-25
+2026-04-13 11:23:48,168 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-25
+2026-04-13 11:23:48,175 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-212
+2026-04-13 11:23:48,175 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-212
+2026-04-13 11:23:48,178 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-46
+2026-04-13 11:23:48,179 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-46
+2026-04-13 11:23:48,193 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-192
+2026-04-13 11:23:48,193 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-192
+2026-04-13 11:23:48,194 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-127
+2026-04-13 11:23:48,195 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-127
+2026-04-13 11:23:48,197 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-193
+2026-04-13 11:23:48,198 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-193
+2026-04-13 11:23:48,198 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-144
+2026-04-13 11:23:48,198 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-144
+2026-04-13 11:23:48,201 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-113
+2026-04-13 11:23:48,201 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-113
+2026-04-13 11:23:48,208 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-245
+2026-04-13 11:23:48,208 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-245
+2026-04-13 11:23:48,219 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-123
+2026-04-13 11:23:48,219 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-252
+2026-04-13 11:23:48,220 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-123
+2026-04-13 11:23:48,220 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-252
+2026-04-13 11:23:48,220 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-10
+2026-04-13 11:23:48,220 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-173
+2026-04-13 11:23:48,220 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-10
+2026-04-13 11:23:48,220 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-173
+2026-04-13 11:23:48,226 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-261
+2026-04-13 11:23:48,226 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-261
+2026-04-13 11:23:48,229 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-105
+2026-04-13 11:23:48,229 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-105
+2026-04-13 11:23:48,231 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-194
+2026-04-13 11:23:48,232 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-194
+2026-04-13 11:23:48,244 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-96
+2026-04-13 11:23:48,244 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-96
+2026-04-13 11:23:48,247 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-189
+2026-04-13 11:23:48,247 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-189
+2026-04-13 11:23:48,254 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-81
+2026-04-13 11:23:48,255 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-81
+2026-04-13 11:23:48,258 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-24
+2026-04-13 11:23:48,259 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-24
+2026-04-13 11:23:48,270 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-76
+2026-04-13 11:23:48,270 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-76
+2026-04-13 11:23:48,279 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-132
+2026-04-13 11:23:48,279 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-132
+2026-04-13 11:23:48,283 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-67
+2026-04-13 11:23:48,284 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-67
+2026-04-13 11:23:48,284 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-224
+2026-04-13 11:23:48,284 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-253
+2026-04-13 11:23:48,285 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-224
+2026-04-13 11:23:48,285 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-253
+2026-04-13 11:23:48,293 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-311
+2026-04-13 11:23:48,293 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-311
+2026-04-13 11:23:48,297 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-121
+2026-04-13 11:23:48,297 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-121
+2026-04-13 11:23:48,308 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-133
+2026-04-13 11:23:48,309 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-133
+2026-04-13 11:23:48,314 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-305
+2026-04-13 11:23:48,314 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-305
+2026-04-13 11:23:48,316 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-148
+2026-04-13 11:23:48,316 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-148
+2026-04-13 11:23:48,317 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-156
+2026-04-13 11:23:48,318 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-156
+2026-04-13 11:23:48,327 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-188
+2026-04-13 11:23:48,327 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-188
+2026-04-13 11:23:48,332 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-199
+2026-04-13 11:23:48,332 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-199
+2026-04-13 11:23:48,343 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-256
+2026-04-13 11:23:48,343 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-256
+2026-04-13 11:23:48,348 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-318
+2026-04-13 11:23:48,348 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-318
+2026-04-13 11:23:48,348 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-150
+2026-04-13 11:23:48,348 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-150
+2026-04-13 11:23:48,352 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-242
+2026-04-13 11:23:48,352 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-242
+2026-04-13 11:23:48,353 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-97
+2026-04-13 11:23:48,354 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-97
+2026-04-13 11:23:48,361 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-172
+2026-04-13 11:23:48,361 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-172
+2026-04-13 11:23:48,366 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-241
+2026-04-13 11:23:48,366 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-241
+2026-04-13 11:23:48,376 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-7
+2026-04-13 11:23:48,376 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-220
+2026-04-13 11:23:48,376 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-7
+2026-04-13 11:23:48,376 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-220
+2026-04-13 11:23:48,380 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-221
+2026-04-13 11:23:48,380 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-221
+2026-04-13 11:23:48,384 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-282
+2026-04-13 11:23:48,384 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-282
+2026-04-13 11:23:48,384 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-30
+2026-04-13 11:23:48,384 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-30
+2026-04-13 11:23:48,400 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-130
+2026-04-13 11:23:48,400 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-130
+2026-04-13 11:23:48,400 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-315
+2026-04-13 11:23:48,401 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-315
+2026-04-13 11:23:48,412 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-154
+2026-04-13 11:23:48,412 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-154
+2026-04-13 11:23:48,421 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-134
+2026-04-13 11:23:48,421 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-134
+2026-04-13 11:23:48,441 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-263
+2026-04-13 11:23:48,441 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-263
+2026-04-13 11:23:48,441 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-297
+2026-04-13 11:23:48,441 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-309
+2026-04-13 11:23:48,441 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-297
+2026-04-13 11:23:48,441 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-309
+2026-04-13 11:23:48,446 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-259
+2026-04-13 11:23:48,447 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-259
+2026-04-13 11:23:48,458 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-320
+2026-04-13 11:23:48,458 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-320
+2026-04-13 11:23:48,486 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-244
+2026-04-13 11:23:48,486 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-244
+2026-04-13 11:23:48,490 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-98
+2026-04-13 11:23:48,490 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-98
+2026-04-13 11:23:48,504 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-231
+2026-04-13 11:23:48,504 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-231
+2026-04-13 11:23:48,527 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-162
+2026-04-13 11:23:48,528 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-162
+2026-04-13 11:23:48,537 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-284
+2026-04-13 11:23:48,537 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-284
+2026-04-13 11:23:48,554 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-169
+2026-04-13 11:23:48,554 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-169
+2026-04-13 11:23:48,566 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-287
+2026-04-13 11:23:48,566 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-287
+2026-04-13 11:23:48,570 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-290
+2026-04-13 11:23:48,570 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-290
+2026-04-13 11:23:48,585 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-85
+2026-04-13 11:23:48,585 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-85
+2026-04-13 11:23:48,593 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-92
+2026-04-13 11:23:48,593 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-92
+2026-04-13 11:23:48,599 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-255
+2026-04-13 11:23:48,599 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-255
+2026-04-13 11:23:48,602 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-257
+2026-04-13 11:23:48,602 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-257
+2026-04-13 11:23:48,605 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-171
+2026-04-13 11:23:48,606 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-171
+2026-04-13 11:23:48,640 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-196
+2026-04-13 11:23:48,640 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-196
+2026-04-13 11:23:48,667 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-53
+2026-04-13 11:23:48,668 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-53
+2026-04-13 11:23:48,671 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-289
+2026-04-13 11:23:48,671 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-289
+2026-04-13 11:23:48,674 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-165
+2026-04-13 11:23:48,675 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-165
+2026-04-13 11:23:48,728 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-198
+2026-04-13 11:23:48,728 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-198
+2026-04-13 11:23:48,747 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-306
+2026-04-13 11:23:48,747 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-306
+2026-04-13 11:23:48,748 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-258
+2026-04-13 11:23:48,748 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-258
+2026-04-13 11:23:48,749 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-251
+2026-04-13 11:23:48,749 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-251
+2026-04-13 11:23:48,761 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-83
+2026-04-13 11:23:48,761 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-83
+2026-04-13 11:23:48,773 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-37
+2026-04-13 11:23:48,773 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-37
+2026-04-13 11:23:48,775 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-20
+2026-04-13 11:23:48,775 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-20
+2026-04-13 11:23:48,806 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-226
+2026-04-13 11:23:48,807 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-226
+2026-04-13 11:23:48,813 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-227
+2026-04-13 11:23:48,813 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-227
+2026-04-13 11:23:48,852 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-69
+2026-04-13 11:23:48,852 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-69
+2026-04-13 11:23:48,869 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-95
+2026-04-13 11:23:48,869 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-95
+2026-04-13 11:23:48,896 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-129
+2026-04-13 11:23:48,896 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-129
+2026-04-13 11:23:48,964 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-281
+2026-04-13 11:23:48,965 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-281
+2026-04-13 11:23:48,973 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-195
+2026-04-13 11:23:48,973 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-195
+2026-04-13 11:23:48,994 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-71
+2026-04-13 11:23:48,994 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-71
+2026-04-13 11:23:49,027 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-223
+2026-04-13 11:23:49,028 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-223
+2026-04-13 11:23:49,135 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-13
+2026-04-13 11:23:49,135 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-13
+2026-04-13 11:23:49,147 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-254
+2026-04-13 11:23:49,147 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-254
+2026-04-13 11:23:49,171 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-225
+2026-04-13 11:23:49,171 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-225
+2026-04-13 11:23:49,248 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-292
+2026-04-13 11:23:49,248 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-292
+2026-04-13 11:23:49,255 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-264
+2026-04-13 11:23:49,255 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-264
+2026-04-13 11:23:49,274 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-285
+2026-04-13 11:23:49,274 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-285
+2026-04-13 11:23:49,282 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-147
+2026-04-13 11:23:49,283 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-147
+2026-04-13 11:23:49,437 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-291
+2026-04-13 11:23:49,437 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-291
+2026-04-13 11:23:49,463 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-286
+2026-04-13 11:23:49,464 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-286
+2026-04-13 11:23:49,627 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-131
+2026-04-13 11:23:49,627 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-229
+2026-04-13 11:23:49,627 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-131
+2026-04-13 11:23:49,627 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-229
+2026-04-13 11:23:49,635 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-197
+2026-04-13 11:23:49,635 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-197
+2026-04-13 11:23:49,727 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Pico - Compra de passagem 1-299
+2026-04-13 11:23:49,728 INFO o.a.j.t.JMeterThread: Thread finished: Pico - Compra de passagem 1-299
+2026-04-13 11:23:49,730 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-04-13 11:23:49,730 INFO o.a.j.s.FileServer: Close: c:/performance/jmeter/data/passageiros.csv
+2026-04-13 11:23:49,735 INFO o.a.j.r.Summariser: summary =    319 in 00:01:02 =    5.1/s Avg:  3069 Min:     0 Max:  6811 Err:     0 (0.00%)
+2026-04-13 11:23:49,737 INFO o.a.j.JMeter: Generating Dashboard
+2026-04-13 11:23:49,737 INFO o.a.j.r.d.ReportGenerator: Flushing result collector before report Generation
+2026-04-13 11:23:49,772 INFO o.a.j.r.p.NormalizerSampleConsumer: Using format, 'ms', to parse timeStamp field
+2026-04-13 11:23:52,207 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): beginDate produced 0 samples
+2026-04-13 11:23:52,207 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): endDate produced 0 samples
+2026-04-13 11:23:52,218 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ApdexSummaryConsumer#stopProducing(): apdexSummary produced 0 samples
+2026-04-13 11:23:52,218 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.RequestsSummaryConsumer#stopProducing(): requestsSummary produced 0 samples
+2026-04-13 11:23:52,279 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.StatisticsSummaryConsumer#stopProducing(): statisticsSummary produced 0 samples
+2026-04-13 11:23:52,287 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.Top5ErrorsBySamplerConsumer#stopProducing(): top5ErrorsBySampler produced 0 samples
+2026-04-13 11:23:52,288 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ErrorsSummaryConsumer#stopProducing(): errorsSummary produced 0 samples
+2026-04-13 11:23:52,288 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.HitsPerSecondGraphConsumer#stopProducing(): hitsPerSecond produced 0 samples
+2026-04-13 11:23:52,974 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyVSRequestGraphConsumer#stopProducing(): latencyVsRequest produced 0 samples
+2026-04-13 11:23:52,979 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.SyntheticResponseTimeDistributionGraphConsumer#stopProducing(): syntheticResponseTimeDistribution produced 0 samples
+2026-04-13 11:23:52,981 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.BytesThroughputGraphConsumer#stopProducing(): bytesThroughputOverTime produced 0 samples
+2026-04-13 11:23:52,981 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.CodesPerSecondGraphConsumer#stopProducing(): codesPerSecond produced 0 samples
+2026-04-13 11:23:53,263 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeVSRequestGraphConsumer#stopProducing(): responseTimeVsRequest produced 0 samples
+2026-04-13 11:23:53,268 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): startIntervalControlerFilter produced 105161 samples
+2026-04-13 11:23:53,268 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TotalTPSGraphConsumer#stopProducing(): totalTPS produced 0 samples
+2026-04-13 11:23:53,268 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ActiveThreadsGraphConsumer#stopProducing(): activeThreadsOverTime produced 0 samples
+2026-04-13 11:23:53,268 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TimeVSThreadGraphConsumer#stopProducing(): timeVsThreads produced 0 samples
+2026-04-13 11:23:53,273 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeDistributionGraphConsumer#stopProducing(): responseTimeDistribution produced 0 samples
+2026-04-13 11:23:53,274 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TransactionsPerSecondGraphConsumer#stopProducing(): transactionsPerSecond produced 0 samples
+2026-04-13 11:23:53,275 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesGraphConsumer#stopProducing(): responseTimePercentiles produced 0 samples
+2026-04-13 11:23:53,311 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesOverTimeGraphConsumer#stopProducing(): responseTimePercentilesOverTime produced 0 samples
+2026-04-13 11:23:53,313 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeOverTimeGraphConsumer#stopProducing(): responseTimesOverTime produced 0 samples
+2026-04-13 11:23:53,314 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ConnectTimeOverTimeGraphConsumer#stopProducing(): connectTimeOverTime produced 0 samples
+2026-04-13 11:23:53,314 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyOverTimeGraphConsumer#stopProducing(): latenciesOverTime produced 0 samples
+2026-04-13 11:23:53,314 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): nameFilter produced 278040 samples
+2026-04-13 11:23:53,314 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): dateRangeFilter produced 55608 samples
+2026-04-13 11:23:53,314 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.NormalizerSampleConsumer#stopProducing(): normalizer produced 18536 samples
+2026-04-13 11:23:53,316 INFO o.a.j.r.p.CsvFileSampleSource: produce(): 18536 samples produced in 3s 456 ms on channel 0
+2026-04-13 11:23:53,316 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'json' of className:'org.apache.jmeter.report.dashboard.JsonExporter'
+2026-04-13 11:23:53,980 INFO o.a.j.r.d.JsonExporter: Found data for consumer statisticsSummary in context
+2026-04-13 11:23:53,980 INFO o.a.j.r.d.JsonExporter: Creating statistics for overall
+2026-04-13 11:23:53,982 INFO o.a.j.r.d.JsonExporter: Creating statistics for other transactions
+2026-04-13 11:23:53,983 INFO o.a.j.r.d.JsonExporter: Checking output folder
+2026-04-13 11:23:53,985 INFO o.a.j.r.d.JsonExporter: Writing statistics JSON to C:\performance\reports\relatorio-pico\statistics.json
+2026-04-13 11:23:54,129 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'html' of className:'org.apache.jmeter.report.dashboard.HtmlTemplateExporter'
+2026-04-13 11:23:54,138 INFO o.a.j.r.d.HtmlTemplateExporter: Will generate dashboard in folder: C:\performance\reports\relatorio-pico
+2026-04-13 11:23:54,838 INFO o.a.j.r.d.HtmlTemplateExporter: Report will be generated in: C:\performance\reports\relatorio-pico, creating folder structure
+2026-04-13 11:23:54,845 INFO o.a.j.r.d.TemplateVisitor: Copying folder from 'C:\apache-jmeter-5.6.3\bin\report-template' to 'C:\performance\reports\relatorio-pico', got message: C:\performance\reports\relatorio-pico, found non empty folder with following content [C:\performance\reports\relatorio-pico\statistics.json], will be ignored
+2026-04-13 11:23:56,485 INFO o.a.j.JMeter: Dashboard generated

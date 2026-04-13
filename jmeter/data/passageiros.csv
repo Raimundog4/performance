@@ -1,0 +1,5 @@
+firstName,address,city,state,zipCode,cardType,creditCardNumber,creditCardMonth,creditCardYear,nameOnCard
+Rai,Rua A,Aracaju,SE,49000000,visa,4111111111111111,12,2028,Rai Aragao
+Teste,Rua B,Itabaianinha,SE,49290000,visa,5555555555554444,11,2029,Teste Usuario
+Maria,Rua C,Salvador,BA,40000000,visa,4012888888881881,10,2030,Maria Silva
+Joao,Rua D,Recife,PE,50000000,visa,4222222222222,09,2027,Joao Souza
